@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Eclipse Noir",
+    "brand": "Lunaris",
+    "category": "noite",
+    "price": 179.9,
+    "description": "Fragrância amadeirada com baunilha e especiarias. Perfeito para noites elegantes e presença marcante.",
+    "image": "https://images.unsplash.com/photo-1523292963527-3f7b5d4f9f5a?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Aurora Bloom",
+    "brand": "Vera Sora",
+    "category": "floral",
+    "price": 159.5,
+    "description": "Notas florais suaves com toque cítrico. Leve, sofisticado e ideal para o dia a dia.",
+    "image": "https://images.unsplash.com/photo-1612810436541-337d2fbc1b1b?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Maré de Sal",
+    "brand": "Oceanic",
+    "category": "fresco",
+    "price": 139.0,
+    "description": "Acordes aquáticos e brisa salgada. Frescor imediato com final limpo e moderno.",
+    "image": "https://images.unsplash.com/photo-1600185365483-26a1b8b6d7c0?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Cacau & Âmbar",
+    "brand": "Nocturne",
+    "category": "gourmet",
+    "price": 189.9,
+    "description": "Doce elegante com cacau, âmbar e notas cremosas. Indicado para quem ama calor e conforto.",
+    "image": "https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Cítrico Privé",
+    "brand": "Atelier 11",
+    "category": "citrico",
+    "price": 149.9,
+    "description": "Cítricos brilhantes com toque herbal. Energia, frescor e assinatura refinada.",
+    "image": "https://images.unsplash.com/photo-1598514982953-df2a5b0f3a2a?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Madeira Serena",
+    "brand": "Terra Fina",
+    "category": "amadeirado",
+    "price": 171.0,
+    "description": "Amadeirado elegante com fundo terroso. Conforto discreto e ótima fixação.",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f84?auto=format&fit=crop&w=1200&q=80"
+  }
+]
+

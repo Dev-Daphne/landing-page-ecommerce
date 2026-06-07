@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cart — Maison Aurelle</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <div>
+          <h1>Maison Aurelle</h1>
+          <p>your cart</p>
+        </div>
+      </div>
+
+      <div class="nav">
+        <a class="pill" href="/index.html">← Catalog</a>
+        <a class="pill" href="/cart.html" style="cursor:default">
+          <span style="font-size:16px">🛒</span>
+          <span> Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:18px 0 50px">
+    <div class="cart-wrap">
+      <div class="cart-header">
+        <h2>Selected items</h2>
+        <div style="color:rgba(255,255,255,.75);font-size:13px">Updates in real time</div>
+      </div>
+
+      <div class="cart-items">
+        <div id="cartEmpty" class="empty" style="display:none">
+          Your cart is empty. Choose a perfume from the collection ✨
+          <div style="margin-top:14px">
+            <a class="btn btn-primary" href="/index.html">View collection</a>
+          </div>
+        </div>
+
+        <div id="cartItems"></div>
+      </div>
+
+      <div class="cart-total">
+        <div>
+          Total: <b id="cartTotal">R$ 0,00</b>
+          <div style="color:rgba(255,255,255,.68);font-size:13px;margin-top:4px">Shipping & payment are for demo purposes</div>
+        </div>
+        <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Maison Aurelle.
+  </footer>
+
+  <script src="/assets/js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+

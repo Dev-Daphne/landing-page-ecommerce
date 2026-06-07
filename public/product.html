@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Product — Maison Aurelle</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <div>
+          <h1>Maison Aurelle</h1>
+          <p>perfume details</p>
+        </div>
+      </div>
+
+      <div class="nav">
+        <a class="pill" href="/index.html">← Back</a>
+        <a class="pill" href="/cart.html" aria-label="Go to cart">
+          <span style="font-size:16px">🛒</span>
+          <span> Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:18px 0 40px">
+    <div id="productDetail"></div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Maison Aurelle.
+  </footer>
+
+  <script src="/assets/js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Maison Aurelle — Perfumes</title>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <div>
+          <h1>Maison Aurelle</h1>
+          <p>perfumes • elegance • signature</p>
+        </div>
+      </div>
+
+      <div class="nav">
+        <div class="search" role="search">
+          <span style="opacity:.9">🔎</span>
+          <input id="searchInput" type="text" placeholder="Search by name..." />
+        </div>
+
+        <a class="pill" href="/cart.html" aria-label="Go to cart">
+          <span style="font-size:16px">🛒</span>
+          <span> Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="hero-content">
+            <div class="kicker">
+              <span class="dot"></span>
+              <span>premium collection • longevity + presence</span>
+            </div>
+            <h2>Perfumes with character. From the first spray to the final note.</h2>
+            <p>
+              Discover fragrances inspired by intense nights, light days, and memories that last.
+              Choose, personalize, and wear your signature.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-primary" id="seeCollection">View collection</button>
+              <a class="btn" href="/cart.html">Go to cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="side-card">
+            <h3>Why you’ll love it</h3>
+            <div class="feature">
+              <div class="icon">✨</div>
+              <div>
+                <b>Fragrance design</b>
+                <small>Balanced notes and an elegant signature.</small>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="icon">⚡</div>
+              <div>
+                <b>Strong longevity</b>
+                <small>Perfect for day and night.</small>
+              </div>
+            </div>
+            <div class="feature" style="margin-bottom:0">
+              <div class="icon">🚚</div>
+              <div>
+                <b>Fast experience</b>
+                <small>Easy selection with a smart cart.</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-card">
+            <h3>Shortcuts</h3>
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <a class="btn" href="#collection" style="flex:1;justify-content:center">Collection</a>
+              <a class="btn" href="/cart.html" style="flex:1;justify-content:center">Cart</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-title">
+        <div>
+          <h3>Perfume catalog</h3>
+          <p>Photos, descriptions, and cart — ready for a premium experience.</p>
+        </div>
+        <div class="filters" aria-label="Filters">
+          <div class="select">
+            <select id="categorySelect" aria-label="Category">
+              <option value="">All categories</option>
+              <option value="noite">Night</option>
+              <option value="floral">Floral</option>
+              <option value="fresco">Fresh</option>
+              <option value="gourmet">Gourmet</option>
+              <option value="citrico">Citrus</option>
+              <option value="amadeirado">Woody</option>
+            </select>
+          </div>
+
+          <div class="range">
+            <div style="display:flex;align-items:center;gap:10px">
+              <input type="range" id="priceRange" min="50" max="250" value="250" />
+              <span class="val" id="priceValue">—</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" id="productsGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Maison Aurelle — demo store with backend + cart.
+  </footer>
+
+  <script src="/assets/js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
